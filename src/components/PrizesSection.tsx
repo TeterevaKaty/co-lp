@@ -38,7 +38,7 @@ export function PrizesSection({ className = '' }: PrizesSectionProps) {
       className={`relative overflow-hidden bg-[#0052a8] text-white ${className}`}
       aria-label="Campaign application and prizes"
     >
-      <div className="relative mx-auto aspect-[1920/4607] w-full max-w-[1920px]">
+      <div className="relative left-1/2 aspect-[1920/4607] w-screen max-w-[1920px] -translate-x-1/2">
         <img
           src={background}
           width="1920"
@@ -59,7 +59,7 @@ export function PrizesSection({ className = '' }: PrizesSectionProps) {
           width="1925"
           height="30"
           alt=""
-          className="absolute top-[0.59%] left-1/2 z-20 w-[100.26%] -translate-x-1/2"
+          className="absolute top-[-2px] left-1/2 z-20 w-[100.26%] -translate-x-1/2"
         />
 
         <img
@@ -269,7 +269,7 @@ export function PrizesSection({ className = '' }: PrizesSectionProps) {
           width="1921"
           height="30"
           alt=""
-          className="absolute bottom-[0.56%] left-1/2 z-20 w-[100.05%] -translate-x-1/2"
+          className="absolute bottom-[-5px] left-1/2 z-20 w-[100.05%] -translate-x-1/2"
         />
       </div>
     </section>

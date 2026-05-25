@@ -1,0 +1,16 @@
+<svg width="460" height="141" viewBox="0 0 460 141" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <path d="M69.5 6.5H389.5C425.675 6.5 453.5 34.295 453.5 68.5C453.5 102.705 425.675 134.5 389.5 134.5H69.5C33.325 134.5 6.5 102.705 6.5 68.5C6.5 34.295 33.325 6.5 69.5 6.5Z" fill="#3AA1FF"/>
+  <path d="M76.5 11.5H396.5C428.925 11.5 453.5 36.075 453.5 69.5C453.5 102.925 428.925 129.5 396.5 129.5H76.5C44.075 129.5 19.5 102.925 19.5 69.5C19.5 36.075 44.075 11.5 76.5 11.5Z" fill="#FF76B6"/>
+  <path d="M72.5 4.5H391.5C427.26 4.5 455.5 31.54 455.5 65.5C455.5 99.46 427.26 128.5 391.5 128.5H72.5C36.74 128.5 8.5 99.46 8.5 65.5C8.5 31.54 36.74 4.5 72.5 4.5Z" fill="white" stroke="#4A1A05" stroke-width="9"/>
+  <text x="230" y="95" text-anchor="middle" font-family="Arial, 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="79" font-weight="900" letter-spacing="-3">
+    <tspan fill="none" stroke="#2A60D4" stroke-width="12" stroke-linejoin="round" dx="-7" dy="7">応募規約</tspan>
+  </text>
+  <text x="230" y="95" text-anchor="middle" font-family="Arial, 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="79" font-weight="900" letter-spacing="-3">
+    <tspan fill="none" stroke="#E673B9" stroke-width="12" stroke-linejoin="round" dx="0" dy="8">応募規約</tspan>
+  </text>
+  <text x="230" y="95" text-anchor="middle" font-family="Arial, 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="79" font-weight="900" letter-spacing="-3">
+    <tspan fill="none" stroke="#F2B244" stroke-width="12" stroke-linejoin="round" dx="7" dy="6">応募規約</tspan>
+  </text>
+  <text x="230" y="95" text-anchor="middle" font-family="Arial, 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="79" font-weight="900" letter-spacing="-3" fill="white" stroke="#4A1A05" stroke-width="10" stroke-linejoin="round">応募規約</text>
+  <text x="230" y="95" text-anchor="middle" font-family="Arial, 'Hiragino Sans', 'Yu Gothic', sans-serif" font-size="79" font-weight="900" letter-spacing="-3" fill="white">応募規約</text>
+</svg>

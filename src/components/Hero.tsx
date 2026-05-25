@@ -15,7 +15,7 @@ export function Hero({ className = '' }: HeroProps) {
         width="3846"
         height="464"
         alt="レシート有効期間 2025年6月23日 月 〜 2025年10月1日 水。応募締切 2025年10月1日 23:59まで。"
-        className="hidden h-auto w-full select-none xl:block"
+        className="relative left-1/2 hidden h-auto w-screen max-w-[1920px] -translate-x-1/2 select-none xl:block"
       />
 
       <div className="mx-auto grid w-full max-w-[1300px] gap-6 px-5 py-8 sm:px-8 lg:h-[216px] lg:grid-cols-[357px_1fr] lg:grid-rows-2 lg:items-center lg:gap-x-10 lg:gap-y-0 xl:hidden">

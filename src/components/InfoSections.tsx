@@ -22,9 +22,11 @@ import contactPhoneNumber from '../assets/info/contact-phone-number.png'
 import contactSideCharacter from '../assets/info/contact-side-character.png'
 import contactTitle from '../assets/info/contact-title.png'
 import freeDialText from '../assets/info/free-dial-text.png'
+import footer from '../assets/info/footer.png'
 import gameBubble from '../assets/info/game-pointer.svg'
 import gameCaption from '../assets/info/game-caption.svg'
 import gameCharacters from '../assets/info/game-characters.png'
+import gameChallengeTitle from '../assets/info/game-challenge-title.svg'
 import gameCta from '../assets/info/game-cta.png'
 import gameEnvironmentNote from '../assets/info/game-environment-note.png'
 import gameIcon from '../assets/info/game-icon.svg'
@@ -41,7 +43,7 @@ import stepImagePrize from '../assets/info/step-image-prize.png'
 import stepImageReceipt from '../assets/info/step-image-receipt.png'
 import stepImageUpload from '../assets/info/step-image-upload.png'
 import termsText from '../assets/info/terms-text.png'
-import termsTitle from '../assets/info/terms-title.png'
+import termsTitle from '../assets/info/terms-title-correct.svg'
 
 type InfoSectionsProps = {
   className?: string
@@ -68,15 +70,17 @@ const steps = [
 export function InfoSections({ className = '' }: InfoSectionsProps) {
   return (
     <section className={`overflow-hidden bg-[#fff1c7] ${className}`}>
-      <div className="relative mx-auto w-full max-w-[1920px] px-5 py-14 sm:px-8 lg:py-[78px]">
+      <div className="relative mx-auto w-full max-w-[1920px] px-5 py-14 sm:px-8 lg:pt-[78px] lg:pb-0">
         <section aria-label="How to apply" className="relative mx-auto max-w-[1348px]">
-          <img
-            src={applyTitle}
-            width="643"
-            height="170"
-            alt="応募方法"
-            className="mx-auto w-[min(54vw,460px)]"
-          />
+          <div className="mx-auto flex h-[clamp(92px,16.7vw,132px)] w-[min(91vw,496px)] items-center justify-center rounded-full border-[4px] border-[#221514] bg-white px-[6.5vw] shadow-[0_2px_0_rgba(34,21,20,0.18)] sm:border-[5px] sm:px-10">
+            <img
+              src={applyTitle}
+              width="643"
+              height="170"
+              alt="応募方法"
+              className="block w-full max-w-[448px]"
+            />
+          </div>
 
           <div className="mt-8 rounded-[28px] border-[6px] border-[#4c1d01] bg-white px-5 py-10 shadow-[5px_5px_30px_rgba(255,255,255,0.75)] sm:rounded-[50px] sm:px-10 lg:px-0 lg:py-[72px]">
             <div className="grid gap-8 lg:grid-cols-[300px_39px_300px_39px_300px] lg:items-start lg:justify-center lg:gap-8">
@@ -125,15 +129,15 @@ export function InfoSections({ className = '' }: InfoSectionsProps) {
           />
         </section>
 
-        <section aria-label="Campaign terms" className="mx-auto mt-[92px] max-w-[1348px]">
+        <section aria-label="Campaign terms" className="relative mx-auto mt-[92px] max-w-[1348px] pt-[147px]">
           <img
             src={termsTitle}
-            width="1834"
-            height="574"
+            width="460"
+            height="141"
             alt="応募規約"
-            className="mx-auto w-[min(54vw,460px)]"
+            className="absolute top-[80px] left-1/2 z-10 w-[min(54vw,460px)] -translate-x-1/2"
           />
-          <div className="mt-8 rounded-[28px] border-[6px] border-[#4c1d01] bg-white px-5 py-10 shadow-[5px_5px_30px_rgba(255,255,255,0.75)] sm:rounded-[50px] sm:px-10 lg:px-24 lg:py-16">
+          <div className="rounded-[28px] border-[6px] border-[#4c1d01] bg-white px-5 py-10 shadow-[5px_5px_30px_rgba(255,255,255,0.75)] sm:rounded-[50px] sm:px-10 lg:px-24 lg:pt-[133px] lg:pb-[79px]">
             <img
               src={termsText}
               width="2210"
@@ -146,7 +150,7 @@ export function InfoSections({ className = '' }: InfoSectionsProps) {
 
         <DecorativeCharacters />
 
-        <section aria-label="Memory game" className="mx-auto mt-[108px]">
+        <section aria-label="Memory game" className="mx-auto mt-[99px]">
           <div className="mx-auto max-w-[1348px] lg:hidden">
             <img
               src={gameTitle}
@@ -198,20 +202,6 @@ export function InfoSections({ className = '' }: InfoSectionsProps) {
               className="mx-auto mt-8 w-full max-w-[496px]"
             />
             <img
-              src={contactTitle}
-              width="1426"
-              height="400"
-              alt="お問い合わせ"
-              className="mx-auto mt-16 w-full max-w-[699px]"
-            />
-            <img
-              src={contactPhone}
-              width="1120"
-              height="128"
-              alt=""
-              className="mx-auto mt-8 w-full max-w-[560px]"
-            />
-            <img
               src={gameEnvironmentNote}
               width="1070"
               height="387"
@@ -220,103 +210,172 @@ export function InfoSections({ className = '' }: InfoSectionsProps) {
             />
           </div>
 
-          <div className="relative left-1/2 hidden aspect-[1920/2055] w-screen max-w-[1920px] -translate-x-1/2 lg:block">
-            <img
-              src={gameTitle}
-              width="1370"
-              height="344"
-              alt="サブレ愛が試される！？神経衰弱ゲーム登場！"
-              className="absolute top-0 left-[35.84%] w-[36.46%]"
-            />
+          <div className="relative left-1/2 hidden h-[2407px] w-screen max-w-[1920px] -translate-x-1/2 lg:block">
+            <div className="absolute top-0 left-[509.5px] h-[287px] w-[917px] overflow-hidden">
+              <img
+                src={gameChallengeTitle}
+                width="917"
+                height="287"
+                alt="サブレのゲームに挑戦しよう！"
+                className="block h-full w-full"
+              />
+            </div>
             <img
               src={gameBubble}
               width="391"
               height="215"
               alt=""
-              className="absolute top-[6.2%] left-[14.84%] w-[20.32%]"
+              className="absolute top-[552px] left-[292.5px] w-[390px]"
             />
             <img
               src={gameIcon}
               width="114"
               height="116"
               alt=""
-              className="absolute top-[20.25%] left-[39.9%] w-[5.9%]"
+              className="absolute top-[1071px] left-[708.5px] w-[113px]"
             />
-            <img
-              src={gameScreen}
-              width="898"
-              height="1708"
-              alt="ゲーム画面"
-              className="absolute top-[14.43%] left-[20.94%] w-[19.89%]"
-            />
+            <div className="absolute top-[699px] left-[409.5px] h-[594px] w-[382px] overflow-hidden">
+              <img
+                src={gameScreen}
+                width="898"
+                height="1708"
+                alt="ゲーム画面"
+                className="block w-full max-w-none"
+              />
+            </div>
             <img
               src={gameCharacters}
               width="1039"
               height="1081"
               alt=""
-              className="absolute top-[14.96%] left-[46.13%] w-[26.32%]"
+              className="absolute top-[660px] left-[893.5px] w-[505px]"
             />
             <img
               src={gameCaption}
               width="917"
               height="287"
               alt=""
-              className="absolute top-[28.45%] left-[52.03%] w-[47.76%]"
+              className="absolute top-[852px] left-[1006.5px] w-[917px]"
             />
             <img
               src={gameCta}
               width="1745"
               height="1106"
               alt=""
-              className="absolute top-[43.89%] left-[42.92%] w-[41.72%]"
+              className="absolute top-[1254px] left-[835.5px] w-[801px]"
             />
             <img
               src={gameSideCopy}
               width="945"
               height="747"
               alt=""
-              className="absolute top-[48.45%] left-[17.29%] w-[25.82%]"
+              className="absolute top-[1423px] left-[356.5px] w-[460px]"
             />
             <img
               src={contactTitle}
               width="1426"
               height="400"
               alt="お問い合わせ"
-              className="absolute top-[71.87%] left-[31.82%] w-[36.39%]"
+              className="absolute top-[1829px] left-[618.5px] w-[699px]"
             />
             <img
               src={contactPhone}
               width="1120"
               height="128"
               alt=""
-              className="absolute top-[82.51%] left-[35.42%] w-[29.17%]"
+              className="absolute top-[2048px] left-[687.5px] w-[560px]"
             />
             <img
               src={decor10972}
               width="641"
               height="671"
               alt=""
-              className="pointer-events-none absolute top-[82.51%] left-[89.43%] w-[16.68%] select-none"
+              className="pointer-events-none absolute top-[2195px] left-[1976.5px] w-[320px] select-none"
             />
             <img
               src={gameEnvironmentNote}
               width="1070"
               height="387"
               alt="ゲーム対応環境"
-              className="absolute top-[87.55%] left-[35.78%] w-[28.49%]"
+              className="absolute top-[2152px] left-[694.5px] w-[547px]"
             />
           </div>
         </section>
       </div>
 
-      <section className="overflow-hidden bg-[#2942af] text-white" aria-label="Contact">
-        <div className="relative mx-auto aspect-[1920/1264] w-full max-w-[1920px] min-w-[760px] sm:min-w-0">
+      <section className="relative overflow-hidden bg-[#2942af] text-white md:h-[1264px]" aria-label="Contact">
+        <div className="relative mx-auto px-5 pt-14 pb-10 md:hidden">
           <img
             src={contactSideCharacter}
             width="282"
             height="412"
             alt=""
-            className="absolute top-[-6.1%] left-[85.52%] w-[7.33%]"
+            className="pointer-events-none absolute top-[-34px] right-[-18px] w-[96px] select-none"
+          />
+          <img
+            src={contactTitle}
+            width="1426"
+            height="400"
+            alt="お問い合わせ"
+            className="relative z-10 mx-auto w-full max-w-[330px]"
+          />
+          <img
+            src={contactLogo}
+            width="1241"
+            height="295"
+            alt=""
+            className="mx-auto mt-8 w-full max-w-[270px]"
+          />
+          <img
+            src={contactOfficeText}
+            width="2050"
+            height="230"
+            alt="「ココナッツサブレ60周年 あなたの推しになりたい!キャンペーン」事務局"
+            className="mx-auto mt-6 w-full max-w-[350px]"
+          />
+
+          <div className="mt-8 flex items-center justify-center gap-4">
+            <div className="flex h-[58px] w-[86px] shrink-0 items-center justify-center rounded-[10px] bg-white">
+              <img
+                src={freeDialText}
+                width="274"
+                height="141"
+                alt="フリーダイヤル"
+                className="w-[68px]"
+              />
+            </div>
+            <img
+              src={contactPhoneNumber}
+              width="1660"
+              height="183"
+              alt="0120-105-251"
+              className="min-w-0 flex-1"
+            />
+          </div>
+
+          <img
+            src={contactPeriodText}
+            width="2168"
+            height="214"
+            alt="受付期間と受付時間"
+            className="mx-auto mt-8 w-full max-w-[350px]"
+          />
+          <img
+            src={contactNotes}
+            width="1857"
+            height="283"
+            alt="お問い合わせに関する注意事項"
+            className="mx-auto mt-8 w-full max-w-[350px]"
+          />
+        </div>
+
+        <div className="relative left-1/2 hidden aspect-[1920/1264] w-screen max-w-[1920px] -translate-x-1/2 md:block">
+          <img
+            src={contactSideCharacter}
+            width="282"
+            height="412"
+            alt=""
+            className="absolute top-[-6.1%] left-[calc(85.52%+7.5px)] w-[7.33%]"
           />
           <img
             src={contactLogo}
@@ -364,11 +423,16 @@ export function InfoSections({ className = '' }: InfoSectionsProps) {
           />
         </div>
 
-        <div className="mx-auto max-w-[1920px] px-5 pb-14 text-center sm:px-8">
-          <p className="text-[12px] leading-[1.6] font-bold text-white sm:text-[16px]">
-            Copyright ©2025 NISSIN CISCO CO.,LTD. All Rights Reserved.
-          </p>
-        </div>
+      </section>
+
+      <section className="flex h-[529px] items-start justify-center overflow-hidden bg-white" aria-label="Footer">
+        <img
+          src={footer}
+          width="1321"
+          height="761"
+          alt="ココナッツサブレの美しい開け方 詳しくはこちら！ Copyright ©2025 NISSIN CISCO CO.,LTD. All Rights Reserved."
+          className="mt-[59.5px] h-auto w-[663px] translate-x-[7.5px]"
+        />
       </section>
     </section>
   )
