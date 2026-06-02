@@ -11,7 +11,7 @@ export function ProductsSection({ className = '' }: ProductsSectionProps) {
       className={`relative overflow-hidden bg-white ${className}`}
       aria-label="Campaign target products"
     >
-      <div className="relative left-1/2 w-screen max-w-[1920px] -translate-x-1/2 px-[4.5vw] pt-[6.2vw] pb-[calc(5vw+47px)]">
+      <div className="relative left-1/2 w-full max-w-[1920px] -translate-x-1/2 px-[4.5vw] pt-[6.2vw] pb-[calc(5vw+47px)]">
         <img
           src={targetProducts}
           width="2679"

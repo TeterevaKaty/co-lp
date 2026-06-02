@@ -38,7 +38,7 @@ export function PrizesSection({ className = '' }: PrizesSectionProps) {
       className={`relative overflow-hidden bg-[#0052a8] text-white ${className}`}
       aria-label="Campaign application and prizes"
     >
-      <div className="relative left-1/2 aspect-[1920/4607] w-screen max-w-[1920px] -translate-x-1/2">
+      <div className="relative left-1/2 aspect-[1920/4607] w-full max-w-[1920px] -translate-x-1/2">
         <img
           src={background}
           width="1920"
